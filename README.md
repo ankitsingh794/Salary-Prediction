@@ -12,6 +12,12 @@ Machine learning system that predicts salaries based on 8 features using real Ka
 
 **Best Model**: Stacking Ensemble (R² = 0.5154, RMSE = $43,096)
 
+## 🌐 Live Demo
+
+🔗 **[Try the Live Demo Here](https://salary-prediction-231003003100.streamlit.app/)**
+
+No installation needed! Access the application directly in your browser.
+
 ## ✨ Features
 
 - 🤖 **8 ML Models**: Random Forest, Gradient Boosting, XGBoost, LightGBM, AdaBoost, Bagging, Voting, Stacking
